@@ -7,4 +7,5 @@
     <li>Shop hardware inventory</li>
     <li>Shelving deliminators for raw materials</li>
     <li>Find and create posters for pertinent FIRST FRC information (motor charts, bolt charts, hole sizing charts, etc)</li>
+    <li>Update Team website</li>
 </ul>
