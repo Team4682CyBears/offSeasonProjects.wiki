@@ -8,4 +8,9 @@
     <li>Shelving deliminators for raw materials</li>
     <li>Find and create posters for pertinent FIRST FRC information (motor charts, bolt charts, hole sizing charts, etc)</li>
     <li>Update Team website</li>
+    <li>Driver station update</li>
+    <ul><li>Electronics (lights with patterns)</li>
+        <li>Frosted top covers</li>
+        <li>Engraved names of previous drivers</li>
+    </ul>
 </ul>
