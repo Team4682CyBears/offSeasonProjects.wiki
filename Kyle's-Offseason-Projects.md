@@ -4,4 +4,5 @@
     <li>HTD pulley mfg (mill)</li>
     <li>Chess pawn (lathe)</li>
     <li>1" belt pulleys</li>
+    <li>Test of 3d printed HTD pulleys (create static test)</li>
 </ul>
