@@ -9,4 +9,5 @@
     <li>Cable tie mount pad</li>
     <li>Rubber bumpers</li>
     <li>Shaft collars (0.5" & 0.375")</li>
+    <li>Create demo mechanisms</li>
 </ul>
