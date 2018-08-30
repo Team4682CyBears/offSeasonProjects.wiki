@@ -8,4 +8,5 @@
     <li>Slider travel</li>
     <li>Cable tie mount pad</li>
     <li>Rubber bumpers</li>
+    <li>Shaft collars (0.5" & 0.375")</li>
 </ul>
